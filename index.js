@@ -7,7 +7,7 @@ const {
 
 const token = process.env.DISCORD_TOKEN;
 if (!token) {
-  console.error("FEHLER: DISCORD_TOKEN fehlt. Bitte in KataBump unter Environment Variables setzen.");
+  console.error("FEHLER: DISCORD_TOKEN fehlt. Bitte DISCORD_TOKEN in der .env-Datei setzen.");
   process.exit(1);
 }
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
